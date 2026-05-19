@@ -1,12 +1,178 @@
-*{
+* {
     box-sizing: border-box;
     padding: 0;
     margin: 0;
-    background-color:#ececec;
+    background-color: #ececec;
 }
 
-.menu{
- background-color: black;
+.menu * {
+    background-color: black;
 }
 
+.menu {
+    padding: 10px;
+    background: black;
+    display: flex;
+    width: 100%;
+    font-family: arial;
+    justify-content: space-between;
+    align-items: center;
+}
 
+.menu h1 {
+    color: white;
+    background: black;
+}
+
+.menu ol {
+    display: flex;
+    gap: 30px;
+    background: black;
+    list-style: none;
+}
+
+.menu ol li {
+    background: black;
+}
+
+ol a {
+    text-decoration: none;
+    background: black;
+    color: white;
+}
+
+main * {
+    background: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container1 {
+    margin-top: 100px;
+    margin-right: 300px;
+    margin-left: 300px;
+    padding: 20px 50px 20px 50px;
+    display: flex;
+    gap: 40px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.20);
+}
+
+.texto {
+    display: flex;
+    flex-direction: column;
+    background: white;
+}
+
+.texto1 hr {
+    margin-right: 75%;
+    border: 1px solid yellowgreen;
+}
+
+.texto2 hr {
+    margin-right: 57%;
+    border: 1px solid yellowgreen;
+}
+
+h2 {
+    background: white;
+    margin-bottom: 5px;
+}
+
+p {
+    background: white;
+    line-height: 1.6;
+    margin-top: 15px;
+    padding-right: 34%;
+}
+
+.container2 {
+    margin-top: 100px;
+    margin-right: 300px;
+    margin-left: 300px;
+    padding: 20px 50px 20px 50px;
+    gap: 40px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.20);
+}
+
+.container2 hr {
+    margin-right: 87%;
+    border: 1px solid yellowgreen;
+}
+
+.lista {
+    padding-left: 20px;
+    margin-top: 20px;
+}
+
+.container3 {
+    margin-top: 100px;
+    margin-right: 300px;
+    margin-left: 300px;
+    padding: 20px 50px 20px 50px;
+    gap: 40px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.20);
+}
+
+.container3 hr {
+    margin-right: 84%;
+    border: 1px solid yellowgreen;
+    margin-bottom: 15px
+}
+
+.container3 th {
+    padding: 5px 0 10px 5px;
+    background-color: rgb(212, 203, 195);
+    line-height: 1.6;
+    text-align: start;
+}
+
+.container3 table {
+    width: 100%;
+    justify-content: space-between;
+}
+
+.container3 td {
+    line-height: 1.6;
+    padding: 10px 5px;
+}
+
+.container4 {
+    margin-top: 100px;
+    margin-right: 300px;
+    margin-left: 300px;
+    padding: 20px 50px 20px 50px;
+    gap: 40px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.20);
+}
+
+.container4 hr {
+    margin-right: 84%;
+    border: 1px solid yellowgreen;
+    margin-bottom: 15px
+}
+
+.imagens {
+    display: flex;
+    gap: 20px;
+}
+
+.imagens img {
+    width: 30%;
+    height: auto
+}
+
+.rodape {
+    padding: 10px;
+    background: black;
+    width: 100%;
+    font-family: arial;
+    text-align: center;
+    color: white;
+}
